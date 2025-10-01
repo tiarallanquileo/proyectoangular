@@ -1,0 +1,12 @@
+#tiltle{
+    text-align: center;
+    color: yellow;
+}
+.btn-action{
+    background-color: violet;
+    color: white;
+}
+
+.btn-action:hover{
+    background-color: coral;
+}

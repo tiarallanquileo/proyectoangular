@@ -1,3 +1,4 @@
-p{
-    color: chartreuse;
+/*referenciando a una clase ->*/
+.navbar{
+    background-color: aqua;
 }
